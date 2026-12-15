@@ -1,31 +1,57 @@
-"""
-Sets are collections that only store unique values. They automatically remove duplicates.
-"""
-empty_set = set()
-number = {1,2,3,4,5,5}
-print(set(number))
-fruits = set(["apple", "banana", "orange"])
-print(type(fruits), fruits)
+#Dictionary...
+student = {
+    "name": "John Doe",
+    "id": 10,
+    "course": {
+        "name": "Optical Communication",
+        "code": "ICE4105"
+    },
+    "year": 2026
+}
+print(student.get("name"))
+print(student["course"]["name"])
+print(list(student.keys()))
+print(len(student))
+x = list(student.items())
+print(x[2])
+student.update({"city": "Dhaka"})
+print(student)
 
-scores = [85, 89, 100, 89, 217, 85]
-print(scores)
-unique_score = set(scores)
-print(unique_score)
+#Set()==> must resture unique value not print the duplicate value...
+collection = {1,2,3,1,4,2,"Python", "Typescript", "Python"}
+print(collection)
+print(len(collection))
 
-colors = {"red", "green"}
-colors.add("blue")
-print(colors)
+newSet = set()
+for i in range(5):
+    newSet.add(i)
+print(newSet)
 
-colors.remove("blue")
-print(colors)
+newSet.remove(4)
+print(newSet)
 
-colors.discard("yellow")
-print(f"Discard: {colors}")
+newSet.pop()
+print(newSet)
 
-if "red" in colors:
-    print("Red color is exists");
+set1 = {1,2,3}
+set2 = {2,3,4}
+print(set1.union(set2))
+print(set1.intersection(set2))
+userSet = set ()
+for i in range(9):
+    userIn = int(input())
+    userSet.add(userIn);
+print(userSet)
 
-# Remove duplicates..
-names = ["Alice", "Bob", "Alice", "Charlie", "Bob"]
-unique_names = list(set(names))
-print(unique_names)
+meaning = {
+    "table": [
+        "a piece of furniture",
+        "list of facts and figure"
+    ],
+    "cat":"a small animal"
+}
+print(meaning)
+print(meaning.get("table"))
+subject = {"Python", "Java", "C++", "Python", "Typescript", "Javascript", "C", "C++", "Java","Javascript"}
+print(f"Subjects are: {subject}")
+print(f"Classroom required for each subject: {len(subject)}")
