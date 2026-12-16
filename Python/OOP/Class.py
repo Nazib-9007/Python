@@ -14,8 +14,24 @@ class Car:
 car = Car()
 print(car.brand, car.color, car.model)
 class Std:
-    def __init__(self, fullName):
+    def __init__(self, fullName, marks):
         self.fullName = fullName
+        self.marks = marks
         print(fullName)
+    def get_avg(self):
+        sum = 0
+        for val in self.marks:
+            sum += val
+        print(sum/3)
+s1 = Std("John Doe", [100, 200, 300]);
+s1.get_avg()
 
-s1 = Std("John Doe");
+class Static:
+    def __init__(self):
+        print("Non Static method!");
+
+    @staticmethod
+    def show():
+        print("Static Method. Using @staticmethod special character")
+St1 = Static()
+St1.show()
