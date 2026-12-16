@@ -1,20 +1,25 @@
-def my_function():
-    print('Hello developer!');
-my_function();
+def myFunction (a, b):
+    return a + b;
+x = myFunction(5,5)
+print(x)
 
-def temperature(temp):
-    return (temp - 32) * 5 / 9
-print(temperature(77));
+def num (a):
+    if a%2 == 0:
+        print("Even Number");
+    else:
+        print("Odd Number");
+num(4)
 
-# pass def means just ignore the function...
-def myFunction():
-    pass;
-#Function Arguments..
-def myFunction(fname):
-    print(f'His/her name is {fname}');
-myFunction('Rabbi bro')
+#Recursion in Function...
+def show(x):
+    if x == 0:
+        return
+    print(x)
+    show(x-1)
+show(5)
 
-# Arbitrary Arguments - *args...
-def my_function(*kids):
-    print("The youngest child is: " + kids[4]); #here kids[] try to check the index from the call function.!
-my_function('Emil', 'Tobias', 'Linus', 'John', 'Doe');
+def fact (f):
+    if (f == 1 or f == 0):
+        return 1
+    return fact(f-1) * f
+print(fact(5))
