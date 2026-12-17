@@ -21,3 +21,25 @@ class Person:
 p1 = Person()
 p1.__show()
 p1.welcome()
+
+#Inheritance...
+class Car:
+    brand = "Toyota"
+    @staticmethod
+    def start():
+        print("Car Starting...")
+
+    @staticmethod
+    def stop():
+        print("Car Stoped!")
+
+class ToyotaCar(Car):
+    def __init__(self, model, year):
+        self.model = model
+        self.year = year
+    def display(self):
+        self.start()
+        print(f"Car model, brand and year: {self.brand}, {self.model}, {self.year}")
+        self.stop()
+car1 = ToyotaCar("XYZ123", 2026)
+car1.display()
