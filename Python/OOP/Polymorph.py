@@ -65,3 +65,15 @@ class Engineer(Employee):
 
 emp1 = Engineer("John Doe", 25)
 emp1.display()
+
+class Order:
+
+    def __init__(self, item, price):
+        self.item = item
+        self.price = price
+
+    def  __gt__(self, odr):
+        return self.price > odr.price
+order1 = Order ("Chips", 20)
+order2 = Order("Water", 15)
+print(order1 > order2)
