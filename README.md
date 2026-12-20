@@ -1,6 +1,6 @@
 <h1 align="center">🐍 Python Repository</h1>
 
-<p align="center">
+<p align="center"> 
   <a href="https://github.com/Nazib-9007/Python">
     <img src="https://img.shields.io/github/stars/Nazib-9007/Python?style=social" alt="GitHub stars">
   </a>
