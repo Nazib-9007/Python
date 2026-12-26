@@ -37,6 +37,7 @@ The primary goal is to strengthen programming fundamentals, improve logical thin
 |---|---|
 | Python 3 | Primary programming language |
 | NumPy | Numerical computing |
+| Pandas | data analysis, cleaning, and manipulation |
 | VS Code | Code editor |
 | Git | Version control |
 | GitHub | Code hosting and project management |
